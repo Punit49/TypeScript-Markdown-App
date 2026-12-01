@@ -1,7 +1,6 @@
 import { Link, useNavigate, useOutletContext } from "react-router";
 import type { Note } from "../../../../routes/AppRoutes";
 import ReactMarkDown from "react-markdown"
-import EditTagsModal from "../components/EditTagsModal";
 
 type ViewNoteProps = {
   onDelete: (id: string) => void;

@@ -2,7 +2,6 @@ import {
   createBrowserRouter,
   redirect,
   RouterProvider,
-  useNavigate,
 } from "react-router";
 import HomePage from "../shared/HomePage";
 import ViewNote from "../features/notes/ui/pages/ViewNote";

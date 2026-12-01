@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { useNavigate } from "react-router";
 import CreatableSelect from "react-select/creatable";
@@ -37,7 +37,6 @@ const Form = ({onSubmit, onAddTag, availableTags, defaultValues}: FormDataProps)
   const {
     register,
     formState: { errors },
-    reset,
     handleSubmit,
     control
   } = useForm<FormData>({ mode: "onTouched", defaultValues: {

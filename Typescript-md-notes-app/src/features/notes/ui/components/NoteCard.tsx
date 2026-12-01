@@ -1,5 +1,4 @@
-import React from 'react'
-import type { NoteData, RawNoteData, Tag } from '../../../../routes/AppRoutes';
+import type { Tag } from '../../../../routes/AppRoutes';
 
 type SimplefiedNotes = {
     id: string, 
@@ -7,7 +6,7 @@ type SimplefiedNotes = {
     tags: Tag[]
 }
 
-const NoteCard = ({id, title, tags}: SimplefiedNotes) => {
+const NoteCard = ({ title, tags}: SimplefiedNotes) => {
     return (
     <div className="card flex flex-col items-center gap-2 justify-center p-4 rounded-sm border border-gray-300">
         <h1 className="text-lg">{title}</h1>

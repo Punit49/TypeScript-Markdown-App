@@ -1,7 +1,6 @@
-import { Controller } from "react-hook-form";
 import { Link } from "react-router";
 import ReactSelect from "react-select";
-import type { Note, Tag } from "../routes/AppRoutes";
+import type { Tag } from "../routes/AppRoutes";
 import { useMemo, useState } from "react";
 import NoteCard from "../features/notes/ui/components/NoteCard";
 import EditTagsModal from "../features/notes/ui/components/EditTagsModal";
