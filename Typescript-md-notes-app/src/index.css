@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+.card{
+    transition: transform ease-in-out .2s;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 5px 8px 0 rgba(0, 0, 0, 0.2);
+}
